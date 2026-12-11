@@ -90,6 +90,24 @@
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
   },
   {
+    "id": "salma",
+    "platform": "android",
+    "profile": "Accountant, 32, lives in Casablanca, reads French, orders dinner for her family, compares stores before choosing.",
+    "goal": "Set up her delivery address, find a pizza place by category, compare 3 or 4 stores, then order two items with cash on delivery.",
+    "locale": "fr-MA",
+    "geo": [33.5731, -7.5898],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "youssef",
+    "platform": "android",
+    "profile": "Student, 22, lives in Casablanca, reads French, knows what he wants, goes straight to search, dark mode.",
+    "goal": "Search for burgers, order two of them with add-ons, and pay cash on delivery.",
+    "locale": "fr-MA",
+    "geo": [33.5731, -7.5898],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
